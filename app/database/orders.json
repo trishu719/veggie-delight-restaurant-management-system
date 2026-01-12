@@ -1,0 +1,48 @@
+[
+    {
+        "order_time": "2026-01-09 21:05:15",
+        "item_id": "2",
+        "item_name": "dosa",
+        "size": "Full",
+        "price": 300,
+        "quantity": 2,
+        "total": 600
+    },
+    {
+        "order_time": "2026-01-10 01:48:09",
+        "item_id": "1",
+        "item_name": "veg pizza",
+        "size": "Half",
+        "price": 100,
+        "quantity": 2,
+        "total": 200
+    },
+    {
+        "order_time": "2026-01-11 02:38:53",
+        "item_id": "11",
+        "item_name": "ice cream",
+        "size": "Half",
+        "price": 30,
+        "quantity": 2,
+        "total": 60
+    },
+    {
+        "order_time": "2026-01-12 20:31:57",
+        "item_id": "11",
+        "item_name": "ice cream",
+        "size": "Half",
+        "price": 30,
+        "quantity": 2,
+        "total": 60
+    },
+    {
+        "order_time": "2026-01-12 21:50:53",
+        "section": "Drinks",
+        "item_id": "DR10",
+        "item_name": "Masala Chai",
+        "size": "Half",
+        "price": 20,
+        "quantity": 2,
+        "total": 40
+    }
+]

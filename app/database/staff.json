@@ -1,0 +1,132 @@
+[
+    {
+        "name": "pooja",
+        "email": "pooja@gmail.com",
+        "password": "123456",
+        "phone": "9809876789",
+        "qualifications": [
+            "12"
+        ],
+        "role": "staff"
+    },
+    {
+        "name": "ashi",
+        "email": "ashi@gmail.com",
+        "password": "12345678",
+        "phone": "3245678987",
+        "qualifications": [
+            "12"
+        ],
+        "role": "staff"
+    },
+    {
+        "name": "heema",
+        "email": "heema@gmail.com",
+        "password": "13579",
+        "phone": "1111111111",
+        "qualifications": [
+            "12"
+        ],
+        "role": "staff"
+    },
+    {
+        "name": "dipa",
+        "email": "dipa@gmail.com",
+        "password": "2468",
+        "phone": "2345678986",
+        "qualifications": [
+            "10"
+        ],
+        "role": "staff"
+    },
+    {
+        "name": "sapna",
+        "email": "sapna@gmail.com",
+        "password": "334455",
+        "phone": "2345678987",
+        "qualifications": [
+            "10"
+        ],
+        "role": "staff"
+    },
+    {
+        "name": "0000000",
+        "email": "asdf@gmail.com",
+        "password": "123456789",
+        "phone": "2345678987",
+        "qualifications": [
+            "12"
+        ],
+        "role": "staff"
+    },
+    {
+        "name": "asdrgh",
+        "email": "aa@gmail.com",
+        "password": "12345678",
+        "phone": "913456789876",
+        "qualifications": [
+            "12"
+        ],
+        "role": "staff"
+    },
+    {
+        "name": "sona",
+        "email": "sona@gmail.com",
+        "password": "22334455",
+        "phone": "917654328756",
+        "qualifications": [
+            "12"
+        ],
+        "role": "staff"
+    },
+    {
+        "name": "ali",
+        "email": "ali@gmail.com",
+        "password": "11111111",
+        "phone": "912345678987",
+        "qualifications": [
+            "10"
+        ],
+        "role": "staff"
+    },
+    {
+        "name": "fara",
+        "email": "fara@gmail.com",
+        "password": "44445555",
+        "phone": "913456789876",
+        "qualifications": [
+            "12"
+        ],
+        "role": "staff"
+    },
+    {
+        "name": "jyoti",
+        "email": "jyoti@gmail.com",
+        "password": "44446666",
+        "phone": "913456789876",
+        "qualifications": [
+            "10"
+        ],
+        "role": "staff"
+    },
+    {
+        "name": "riya",
+        "email": "riya@gmail.com",
+        "password": "22336677",
+        "phone": "914356787654",
+        "qualifications": [
+            "12"
+        ],
+        "role": "staff"
+    },
+    {
+        "name": "shiv",
+        "email": "shiv@gmail.com",
+        "password": "33333333",
+        "phone": "914567898765",
+        "qualifications": [
+            "12"
+        ],
+        "role": "staff"
+    }
+]

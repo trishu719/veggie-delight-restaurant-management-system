@@ -1,0 +1,12 @@
+[
+    {
+        "name": "pooja",
+        "email": "pooja123@gmail.com",
+        "password": "09876543",
+        "phone": "9809876789",
+        "qualifications": [
+            "12"
+        ],
+        "role": "admin"
+    }
+]

@@ -1,0 +1,67 @@
+{
+    "restaurant": {
+        "name": "Veggie Delight",
+        "sections": [
+            {
+                "section_name": "Starters",
+                "items": [
+                    {"fid": "S1", "name": "Paneer Tikka", "half": "120", "full": "200"},
+                    {"fid": "S2", "name": "Veg Spring Roll", "half": "80", "full": "150"},
+                    {"fid": "S3", "name": "Hara Bhara Kabab", "half": "100", "full": "180"},
+                    {"fid": "S4", "name": "Corn Chilli", "half": "90", "full": "160"},
+                    {"fid": "S5", "name": "Cheese Balls", "half": "110", "full": "190"},
+                    {"fid": "S6", "name": "Crispy Veg Pakora", "half": "70", "full": "140"},
+                    {"fid": "S7", "name": "Veg Manchurian", "half": "120", "full": "200"},
+                    {"fid": "S8", "name": "Paneer 65", "half": "130", "full": "210"},
+                    {"fid": "S9", "name": "Stuffed Mushroom", "half": "140", "full": "220"},
+                    {"fid": "S10", "name": "Chilli Paneer", "half": "150", "full": "230"}
+                ]
+            },
+            {
+                "section_name": "Main Course",
+                "items": [
+                    {"fid": "M1", "name": "Veg Biryani", "half": "120", "full": "220"},
+                    {"fid": "M2", "name": "Paneer Butter Masala", "half": "150", "full": "250"},
+                    {"fid": "M3", "name": "Dal Makhani", "half": "130", "full": "230"},
+                    {"fid": "M4", "name": "Chole Masala", "half": "120", "full": "200"},
+                    {"fid": "M5", "name": "Mix Veg Curry", "half": "110", "full": "190"},
+                    {"fid": "M6", "name": "Palak Paneer", "half": "140", "full": "240"},
+                    {"fid": "M7", "name": "Aloo Gobi", "half": "100", "full": "180"},
+                    {"fid": "M8", "name": "Veg Korma", "half": "130", "full": "210"},
+                    {"fid": "M9", "name": "Baingan Bharta", "half": "120", "full": "200"},
+                    {"fid": "M10", "name": "Matar Paneer", "half": "140", "full": "230"}
+                ]
+            },
+            {
+                "section_name": "Desserts",
+                "items": [
+                    {"fid": "D1", "name": "Gulab Jamun", "half": "50", "full": "90"},
+                    {"fid": "D2", "name": "Rasgulla", "half": "50", "full": "90"},
+                    {"fid": "D3", "name": "Kaju Katli", "half": "70", "full": "130"},
+                    {"fid": "D4", "name": "Rasmalai", "half": "80", "full": "140"},
+                    {"fid": "D5", "name": "Ice Cream Vanilla", "half": "30", "full": "50"},
+                    {"fid": "D6", "name": "Ice Cream Chocolate", "half": "30", "full": "50"},
+                    {"fid": "D7", "name": "Chocolate Brownie", "half": "60", "full": "110"},
+                    {"fid": "D8", "name": "Carrot Halwa", "half": "70", "full": "120"},
+                    {"fid": "D9", "name": "Fruit Custard", "half": "60", "full": "100"},
+                    {"fid": "D10", "name": "Jalebi", "half": "50", "full": "90"}
+                ]
+            },
+            {
+                "section_name": "Drinks",
+                "items": [
+                    {"fid": "DR1", "name": "Lemon Juice", "half": "40", "full": "70"},
+                    {"fid": "DR2", "name": "Cold Coffee", "half": "60", "full": "120"},
+                    {"fid": "DR3", "name": "Fresh Lime Soda", "half": "50", "full": "90"},
+                    {"fid": "DR4", "name": "Mango Shake", "half": "60", "full": "110"},
+                    {"fid": "DR5", "name": "Chocolate Shake", "half": "70", "full": "120"},
+                    {"fid": "DR6", "name": "Buttermilk", "half": "30", "full": "50"},
+                    {"fid": "DR7", "name": "Mineral Water", "half": "20", "full": "30"},
+                    {"fid": "DR8", "name": "Orange Juice", "half": "50", "full": "90"},
+                    {"fid": "DR9", "name": "Green Tea", "half": "30", "full": "50"},
+                    {"fid": "DR10", "name": "Masala Chai", "half": "20", "full": "40"}
+                ]
+            }
+        ]
+    }
+}

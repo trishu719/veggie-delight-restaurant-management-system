@@ -1,0 +1,46 @@
+{
+    "tables": [
+        {
+            "table_id": 1,
+            "seats": 6,
+            "bookings": [
+                {
+                    "customer_name": "pooja",
+                    "date": "2026-01-09",
+                    "time": "12:30",
+                    "duration_hours": 2.0,
+                    "seats": 6
+                }
+            ]
+        },
+        {
+            "table_id": 2,
+            "seats": 4,
+            "bookings": [
+                {
+                    "customer_name": "POOJA",
+                    "mobile": "2365789870",
+                    "date": "2026-01-10",
+                    "time": "2:00",
+                    "duration_hours": 2.0,
+                    "seats": 4
+                }
+            ]
+        },
+        {
+            "table_id": 3,
+            "seats": 8,
+            "bookings": []
+        },
+        {
+            "table_id": 4,
+            "seats": 2,
+            "bookings": []
+        },
+        {
+            "table_id": 5,
+            "seats": 6,
+            "bookings": []
+        }
+    ]
+}
